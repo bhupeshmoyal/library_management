@@ -1,6 +1,7 @@
 from django.apps import AppConfig
 
 
-class UserConfig(AppConfig):
+class LibraryAuthConfig(AppConfig):
     default_auto_field = 'django.db.models.BigAutoField'
-    name = 'user'
+    name = 'library_auth'
+    label = 'library_auth'
